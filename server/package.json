@@ -1,0 +1,25 @@
+{
+  "name": "quant-casino-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev:player": "tsx watch src/playerServer.ts",
+    "dev:admin": "tsx watch src/adminServer.ts",
+    "build": "tsc",
+    "start:player": "node dist/playerServer.js",
+    "start:admin": "node dist/adminServer.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^10.0.2",
+    "fastify": "^5.2.1",
+    "pg": "^8.13.3",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
