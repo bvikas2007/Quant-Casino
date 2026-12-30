@@ -14,7 +14,7 @@ Real-time multiplayer quantitative trading & risk-management competition platfor
 
 1. **Clone the repository:**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/bvikas2007/Quant-Casino.git
    cd "Quant Casino"
    ```
 
